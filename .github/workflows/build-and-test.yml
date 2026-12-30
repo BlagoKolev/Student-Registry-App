@@ -43,5 +43,4 @@ jobs:
         uses: johnbeynon/render-deploy-action@v0.0.8
         with:
           service-id: ${{ secrets.SERVICE_ID }}
-          api-key: ${{ secrets.RENDER_TOKEN }}
-          wait-for-success: true    
+          api-key: ${{ secrets.RENDER_TOKEN }}  
